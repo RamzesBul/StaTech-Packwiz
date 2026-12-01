@@ -1,0 +1,13 @@
+name = "PaperDoll"
+filename = "paperdoll-neoforge-1.5.3-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "f9a000e4c1a729a55de6aa5f3a3cfd6220e43957"
+url = "https://cdn.modrinth.com/data/edwFXb9k/versions/vySxPJue/paperdoll-neoforge-1.5.3-mc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "edwFXb9k"
+version = "vySxPJue"

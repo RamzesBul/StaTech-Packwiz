@@ -1,0 +1,20 @@
+{
+  "fluid": "#c:light_fuel",
+  "sound_pitch": 1.0,
+  "normal": {
+    "speed": 96,
+    "strength": 2400,
+    "burn_rate": 0.05
+  },
+  "modular": {
+    "speed": 96,
+    "strength": 3200,
+    "burn_rate": 0.05
+  },
+  "huge": {
+    "speed": 192,
+    "strength": 6400,
+    "burn_rate": 0.05
+  },
+  "burner_multiplier": 0.0
+}

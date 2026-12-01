@@ -1,0 +1,13 @@
+name = "Large Ore Deposits"
+filename = "AdLods-1.21.1-9.1.7.1-NeoForge-build.1480.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ea4e2fe31ebfcbed229a4d1ad2750761bb57e421"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9859708
+project-id = 318833

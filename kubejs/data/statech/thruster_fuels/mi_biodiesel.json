@@ -1,0 +1,6 @@
+{
+    "fluid": "modern_industrialization:biodiesel",
+    "thrust_multiplier": 0.9,
+    "consumption_multiplier": 1.1,
+    "required_mod": "modern_industrialization"
+}

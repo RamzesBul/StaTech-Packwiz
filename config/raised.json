@@ -1,0 +1,38 @@
+{
+  "groups": {
+    "Default": {
+      "offset": {
+        "x": 0,
+        "y": 2
+      },
+      "layers": {
+        "minecraft:action_bar": {
+          "position": "BOTTOM"
+        },
+        "minecraft:hotbar": {
+          "position": "BOTTOM"
+        }
+      }
+    },
+    "FD": {
+      "offset": {
+        "x": 0,
+        "y": 2
+      },
+      "layers": {
+        "appleskin:food_offset": {
+          "position": "BOTTOM"
+        },
+        "appleskin:hunger_restored": {
+          "position": "BOTTOM"
+        },
+        "appleskin:saturation_level": {
+          "position": "BOTTOM"
+        }
+      }
+    }
+  },
+  "settings": {
+    "selectionIndicator": "AUTO"
+  }
+}

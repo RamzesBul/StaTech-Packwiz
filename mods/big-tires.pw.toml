@@ -1,0 +1,12 @@
+name = "Big Tires"
+filename = "bigtires-1.0.0-beta3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "34e3821d284ddc94ffa5f8a2b8bff7d57e45309e"
+url = "https://cdn.modrinth.com/data/MWW53CBR/versions/K2JKOkgi/bigtires-1.0.0-beta3.jar"
+
+[update.modrinth]
+mod-id = "MWW53CBR"
+version = "K2JKOkgi"

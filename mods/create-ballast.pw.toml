@@ -1,0 +1,12 @@
+name = "Create: Ballast"
+filename = "ballastmod-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc7a83667104c1307e40de01468f0deb6702b400"
+url = "https://cdn.modrinth.com/data/5ypXYrfG/versions/XzlV3NlT/ballastmod-0.1.1.jar"
+
+[update.modrinth]
+mod-id = "5ypXYrfG"
+version = "XzlV3NlT"

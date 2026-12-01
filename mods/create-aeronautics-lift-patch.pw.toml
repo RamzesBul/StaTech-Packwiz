@@ -1,0 +1,12 @@
+name = "Create Aeronautics Lift Patch"
+filename = "create-aeronautics-lift-patch-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1baa3312d1b29414dd41a77ed5c665bbbd63cf44"
+url = "https://cdn.modrinth.com/data/wEWnF0xx/versions/b5GqYXEI/create-aeronautics-lift-patch-1.1.0.jar"
+
+[update.modrinth]
+mod-id = "wEWnF0xx"
+version = "b5GqYXEI"

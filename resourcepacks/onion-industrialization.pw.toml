@@ -1,0 +1,13 @@
+name = "Onion Industrialization"
+filename = "Onion Industrialization.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "149bf4bcae4c8c1a8ce61d6fc7c61807b2f5c17b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9197705
+project-id = 1729308

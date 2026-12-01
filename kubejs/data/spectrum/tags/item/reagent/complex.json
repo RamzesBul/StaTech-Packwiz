@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "botania:gaia_spirit", "required": false }
+  ]
+}

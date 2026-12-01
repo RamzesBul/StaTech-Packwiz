@@ -1,0 +1,20 @@
+{
+  "fluid": "#kubejs:pentaborane",
+  "sound_pitch": 1.3,
+  "normal": {
+    "speed": 192,
+    "strength": 24576,
+    "burn_rate": 0.05
+  },
+  "modular": {
+    "speed": 192,
+    "strength": 32768,
+    "burn_rate": 0.05
+  },
+  "huge": {
+    "speed": 256,
+    "strength": 65536,
+    "burn_rate": 0.05
+  },
+  "burner_multiplier": 0.0
+}

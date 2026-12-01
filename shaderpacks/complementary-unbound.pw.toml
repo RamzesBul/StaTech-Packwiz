@@ -1,0 +1,12 @@
+name = "Complementary Shaders - Unbound"
+filename = "ComplementaryUnbound_r5.10.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip"
+hash-format = "sha1"
+hash = "7a9a6b667b89d6b442837c5c367cd6cc8356b400"
+
+[update.modrinth]
+mod-id = "R6NEzAwj"
+version = "QJiYQisE"

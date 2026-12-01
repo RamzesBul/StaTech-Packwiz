@@ -1,0 +1,6 @@
+{
+    "fluid": "modern_industrialization:pentaborane",
+    "thrust_multiplier": 2.0,
+    "consumption_multiplier": 0.6,
+    "required_mod": "modern_industrialization"
+}

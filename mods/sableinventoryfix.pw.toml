@@ -1,0 +1,8 @@
+name = "Sable Assembly Inventory Fix"
+filename = "sableinventoryfix-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Server-Fixes/releases/download/v1.0.0/sableinventoryfix-1.0.0.jar"
+hash-format = "sha256"
+hash = "e3d1804054098fff8b742b3e9364d059d5562f9b181eb86975d33bf494780322"

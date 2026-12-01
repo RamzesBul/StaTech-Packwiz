@@ -1,0 +1,13 @@
+name = "AMIMI (Advanced Multiblock Info for Modern Industrialization)"
+filename = "amimi-1.0.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "65f3cc425d5aa4fbfa9cf77f0ca299194cdd5140"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9864211
+project-id = 1625971

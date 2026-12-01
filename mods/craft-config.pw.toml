@@ -1,0 +1,13 @@
+name = "Craft Config Lib"
+filename = "craft_config-1.1.12+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4321056263d5b5f29b57b5d4e99b66ae98eca72f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8300316
+project-id = 1530219

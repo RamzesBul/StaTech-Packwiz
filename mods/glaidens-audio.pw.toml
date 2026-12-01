@@ -1,0 +1,12 @@
+name = "Glaiden's Audio"
+filename = "glaidens_audio_mod-1.5.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "39603874a2c6d2cc2eac00cab142409f24cf1c26"
+url = "https://cdn.modrinth.com/data/JQHhusVl/versions/FYHoO8Aq/glaidens_audio_mod-1.5.4-neoforge-1.21.1.jar"
+
+[update.modrinth]
+mod-id = "JQHhusVl"
+version = "FYHoO8Aq"

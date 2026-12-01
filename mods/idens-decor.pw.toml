@@ -1,0 +1,13 @@
+name = "Iden's Decor"
+filename = "iden_decor-3.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "43946fd1fe15b42f1751ae9aeedc6b1dcf8f9ec2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638350
+project-id = 1451671

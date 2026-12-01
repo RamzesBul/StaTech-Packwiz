@@ -1,0 +1,8 @@
+name = "No Recipe Advancements"
+filename = "norecipeadvancements-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Server-Fixes/releases/download/v1.0.0/norecipeadvancements-1.0.0.jar"
+hash-format = "sha256"
+hash = "41b9e69de00275100975ea6ae7b51c649cfc4db5b4da61af7f88f2b05ac5ccaa"

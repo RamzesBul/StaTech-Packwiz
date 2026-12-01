@@ -1,0 +1,13 @@
+name = "TCDCommons API"
+filename = "tcdcommons-3.12.8+neoforge-1.21.1-rev.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e7e47f3a4eb036179e1ccc618f3221daa0774e88"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9299321
+project-id = 711539

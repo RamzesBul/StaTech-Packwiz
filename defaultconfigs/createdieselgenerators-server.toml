@@ -1,0 +1,7 @@
+# StaTech + Sable: crude oil comes only from the MI Oil Drilling Rig.
+# CDG oil chunks are disabled. Missing keys are filled with defaults by NeoForge.
+["Server Configs"]
+
+	["Server Configs"."Oil Config"]
+		"Disable normal oil chunks" = true
+		"Disable high oil chunks" = true

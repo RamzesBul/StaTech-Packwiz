@@ -1,0 +1,13 @@
+name = "Craftoria: Emissive Ores"
+filename = "Statech Emissive Ores 2.2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4cf2dc9e562eb78bc77dd7df13bf49eda1f2d26b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8694843
+project-id = 1105846

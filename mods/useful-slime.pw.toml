@@ -1,0 +1,13 @@
+name = "Useful Slime (NeoForge/Fabric)"
+filename = "UsefulSlime-neoforge-1.21-1.12.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c28c5cd46ef337bb49fb1defacc1209341268d19"
+url = "https://cdn.modrinth.com/data/CzM6C1W0/versions/iTRbN0Dn/UsefulSlime-neoforge-1.21-1.12.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "CzM6C1W0"
+version = "iTRbN0Dn"

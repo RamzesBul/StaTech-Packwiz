@@ -1,0 +1,13 @@
+name = "Screw Lib"
+filename = "screwlib-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cccd3d306d482e718a1b4efdf595e3e65bdd2cce"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9438936
+project-id = 1784005

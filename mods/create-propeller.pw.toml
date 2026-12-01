@@ -1,0 +1,12 @@
+name = "Create: Propellers"
+filename = "createpropellers-0.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc69aba62b958f2fd8606808ebf861d9efc2ffaa"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9312964
+project-id = 1729364

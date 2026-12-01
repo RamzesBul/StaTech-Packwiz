@@ -1,0 +1,6 @@
+{
+    "fluid": "modern_industrialization:boosted_diesel",
+    "thrust_multiplier": 1.4,
+    "consumption_multiplier": 0.8,
+    "required_mod": "modern_industrialization"
+}

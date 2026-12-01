@@ -1,0 +1,12 @@
+name = "Drive-By-Sable"
+filename = "drivebysable-r2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d99811af6af84442f24e0ca4ebd758859078741a"
+url = "https://cdn.modrinth.com/data/rrNGnYXg/versions/AExueGLn/drivebysable-r2.1.0.jar"
+
+[update.modrinth]
+mod-id = "rrNGnYXg"
+version = "AExueGLn"

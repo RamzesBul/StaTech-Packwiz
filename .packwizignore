@@ -1,0 +1,8 @@
+/.local-mods/
+/.git/
+/.gitignore
+/.gitattributes
+/README.md
+/LICENSE
+/prism/
+/packwiz.exe

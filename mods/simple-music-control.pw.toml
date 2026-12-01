@@ -1,0 +1,13 @@
+name = "Simple Music Control"
+filename = "simple_music_control-neoforge-1.5.7-1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "4084011474b079b3e92a1d3f5b0a7305fdc1485f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9787715
+project-id = 1185599

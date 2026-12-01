@@ -1,0 +1,13 @@
+name = "StaTech Industry"
+author = "staitc, Purple Dino, & GronkDev"
+version = "2.0.7-hotfix"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2b821b9f7d6ed1112c3b5c4276151e442c57e500c2c0d8f104e8f2c5ceed3136"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

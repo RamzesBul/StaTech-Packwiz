@@ -1,0 +1,13 @@
+name = "Music and Melody"
+filename = "music-and-melody-21.1-r4.3-neoforge-cf.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "480141b36fbdb877c4cd5ce0dcbfb181b4eef694"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8804568
+project-id = 1544814

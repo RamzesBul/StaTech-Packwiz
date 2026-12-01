@@ -1,0 +1,13 @@
+name = "MI Tweaks"
+filename = "mi-tweaks-1.9.8-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9e5fdfbf0e63cbc81957245e79bcb867877b411"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9883084
+project-id = 1068413

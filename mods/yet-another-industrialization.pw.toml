@@ -1,0 +1,13 @@
+name = "Yet Another Industrialization!"
+filename = "yet_another_industrialization-1.6.6-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "96707bf02ff962016eb847321709467227ab75a0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9864008
+project-id = 1358516

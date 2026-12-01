@@ -1,0 +1,13 @@
+name = "Cultural Creators (Create and Cultural Delights Addon)"
+filename = "cultural-creators-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "efc3bdc4dcdc1592193bb8a14eafb88f20519cde"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8642513
+project-id = 953832

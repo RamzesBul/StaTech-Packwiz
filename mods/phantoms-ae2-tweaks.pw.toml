@@ -1,0 +1,13 @@
+name = "Phantom's AE2 Tweaks"
+filename = "phantoms_ae2_tweaks-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4cf226d0f6911dfce54ea0e0d7dfc45f8acd4b40"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9520844
+project-id = 1793293

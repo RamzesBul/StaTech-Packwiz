@@ -1,0 +1,13 @@
+name = "Better Statistics Screen"
+filename = "betterstats-3.13.9+neoforge-1.21.1-rev.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "64e72552383ab58a36f081e22ed9f56672333307"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9299323
+project-id = 667464

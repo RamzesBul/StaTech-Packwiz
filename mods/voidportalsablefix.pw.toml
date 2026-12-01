@@ -1,0 +1,8 @@
+name = "Void Portal Sable Fix"
+filename = "voidportalsablefix-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Server-Fixes/releases/download/v1.0.0/voidportalsablefix-1.0.0.jar"
+hash-format = "sha256"
+hash = "f7790e05900f16360beefd73f10f0425bfc49968d3ae9a674b845ff65d738de4"

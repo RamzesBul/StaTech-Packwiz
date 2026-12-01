@@ -1,0 +1,171 @@
+{
+  "name": "book.spectrum.guidebook.mod_integration.botania.name",
+  "icon": {
+    "item": "botania:mana_pool"
+  },
+  "condition": {
+    "type": "modonomicon:and",
+    "children": [
+      {
+        "type": "modonomicon:mod_loaded",
+        "mod_id": "botania"
+      },
+      {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:place_pedestal"
+      }
+    ]
+  },
+  "category": "spectrum:mod_integration",
+  "hide_while_locked": true,
+  "parents": [],
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "x": 6,
+  "y": 0,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "title": "book.spectrum.guidebook.mod_integration.botania.name",
+      "text": "book.spectrum.guidebook.mod_integration.botania.intro.text"
+    },
+    {
+      "type": "spectrum:anvil_crushing",
+      "title": "container.spectrum.rei.anvil_crushing.title",
+      "recipe_id": "spectrum:mod_integration/botania/anvil_crushing/petals/magenta_mystical_flower_to_petals",
+      "text": "book.spectrum.guidebook.mod_integration.botania.anvil_crushing.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.mod_integration.botania.petal_picking.title",
+      "item": {
+        "item": "botania:magenta_mystical_petal"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.petal_picking.text"
+    },
+    {
+      "type": "spectrum:pedestal_crafting",
+      "text": "book.spectrum.guidebook.mod_integration.botania.glimmering.text",
+      "title": "book.spectrum.guidebook.mod_integration.botania.glimmering.title",
+      "recipe_id": "spectrum:mod_integration/botania/pedestal/glimmering_flowers/purple_glimmering_flower"
+    },
+    {
+      "type": "spectrum:pedestal_crafting",
+      "text": "book.spectrum.guidebook.mod_integration.botania.mushrooms.text",
+      "title": "book.spectrum.guidebook.mod_integration.botania.mushrooms.title",
+      "recipe_id": "spectrum:mod_integration/botania/pedestal/mushrooms/blue_mushroom"
+    },
+    {
+      "type": "spectrum:pedestal_crafting",
+      "text": "book.spectrum.guidebook.mod_integration.botania.floral_fertilizer.text",
+      "recipe_id": "spectrum:mod_integration/botania/pedestal/floral_fertilizer"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "item": {
+        "item": "botania:black_hole_talisman"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.black_hole_talisman.text",
+      "title": "book.spectrum.guidebook.mod_integration.botania.black_hole_talisman.title"
+    },
+    {
+      "type": "spectrum:spirit_instiller_crafting",
+      "text": "book.spectrum.guidebook.mod_integration.botania.blacker_lotus.text",
+      "recipe_id": "spectrum:mod_integration/botania/spirit_instiller/blacker_lotus"
+    },
+    {
+      "type": "spectrum:spirit_instiller_crafting",
+      "text": "book.spectrum.guidebook.mod_integration.botania.blackest_lotus.text",
+      "recipe_id": "spectrum:mod_integration/botania/spirit_instiller/blackest_lotus"
+    },
+    {
+      "type": "spectrum:primordial_fire_burning",
+      "text": "book.spectrum.guidebook.mod_integration.botania.least_black_lotus.text",
+      "recipe_id": "spectrum:mod_integration/botania/primordial_fire_burning/least_black_lotus"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "botania:black_lotus"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.black_lotus_reagent.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "botania:blacker_lotus"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.blacker_lotus_reagent.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "spectrum:blackest_lotus"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.blackest_lotus_reagent.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "spectrum:least_black_lotus"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.least_black_lotus_reagent.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "botania:gaia_spirit"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.life_essence_reagent.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "botania:mana_powder"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.mana_powder_reagent.text"
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "title": "book.spectrum.guidebook.potion_reagent",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:milestones/unlock_complex_reagents"
+      },
+      "item": {
+        "item": "botania:pixie_dust"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.botania.pixie_dust_reagent.text"
+    }
+  ]
+}

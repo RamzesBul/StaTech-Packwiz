@@ -1,0 +1,13 @@
+name = "Better Tab Info"
+filename = "better_tab-2.2.1+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "9c78e9f030054e9d9f423f92e0a7c09a976f63fa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8443022
+project-id = 1420609

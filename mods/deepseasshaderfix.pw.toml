@@ -1,0 +1,8 @@
+name = "Deep Seas Shader Fog Fix"
+filename = "deepseasshaderfix-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Client-Fixes/releases/download/v1.0.0/deepseasshaderfix-1.0.0.jar"
+hash-format = "sha256"
+hash = "189897bdf6ed1a7fd4301a3ae16011c1160ff2954b61cf2794d3022a101aaa5b"

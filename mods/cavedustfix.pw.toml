@@ -1,0 +1,8 @@
+name = "Cave Dust Fix"
+filename = "cavedustfix-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Client-Fixes/releases/download/v1.0.0/cavedustfix-1.0.0.jar"
+hash-format = "sha256"
+hash = "5e43e96eda17c36bd2512e215b655552e8a846dd9e6e7830e8d866e8f1f66d5d"

@@ -1,0 +1,20 @@
+{
+  "fluid": "#c:creosote",
+  "sound_pitch": 0.6,
+  "normal": {
+    "speed": 64,
+    "strength": 2400,
+    "burn_rate": 0.05
+  },
+  "modular": {
+    "speed": 64,
+    "strength": 3200,
+    "burn_rate": 0.05
+  },
+  "huge": {
+    "speed": 160,
+    "strength": 6400,
+    "burn_rate": 0.05
+  },
+  "burner_multiplier": 0.0
+}

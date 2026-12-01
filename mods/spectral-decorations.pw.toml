@@ -1,0 +1,13 @@
+name = "Spectral Decorations"
+filename = "SpectralDecorations-1.10.1-1.21.1-neo.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5cc1f1bd800890e6b790422999912299e3832a52"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9071776
+project-id = 990498

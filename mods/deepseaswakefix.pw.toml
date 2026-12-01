@@ -1,0 +1,8 @@
+name = "Deep Seas Wake Crash Fix"
+filename = "deepseaswakefix-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Server-Fixes/releases/download/v1.0.0/deepseaswakefix-1.0.0.jar"
+hash-format = "sha256"
+hash = "bfee47602a9d27be4de0cf047da5293e05c2c79ef9cc297ddf83086f15da5a41"
