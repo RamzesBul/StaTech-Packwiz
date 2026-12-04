@@ -11390,7 +11390,7 @@ hash = "4e17f9d8c471d2cd860a5230cd744c54b006436bc532c5f8c0cfb8a5ef5c7b9c"
 
 [[files]]
 file = "kubejs/server_scripts/mods/platinum_progression.js"
-hash = "62c6885111618586a2d4a8ee3c10d4653146762ea6f718f54daa6f3a5af2ad55"
+hash = "334cd734012e1497c791e236d702638577708028cffba1bf0f89d7f403fafae7"
 
 [[files]]
 file = "kubejs/server_scripts/mods/scannable.js"
