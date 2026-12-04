@@ -1,12 +1,12 @@
 name = "TACZ Aeronautics compat"
-filename = "tacz_aero_compat-1.8.0.jar"
+filename = "tacz_aero_compat-1.9.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "119204f6baf382da70903db2c16d7ddde4adbe69"
-url = "https://cdn.modrinth.com/data/jgOzA8I4/versions/maK19KHR/tacz_aero_compat-1.8.0.jar"
+hash = "75702ec0b229979dbbe1f91c2c6af998c8139cf0"
+url = "https://edge.forgecdn.net/files/9573/109/tacz_aero_compat-1.9.0.jar"
 
-[update.modrinth]
-mod-id = "jgOzA8I4"
-version = "maK19KHR"
+[update.curseforge]
+file-id = 9573109
+project-id = 1530288
