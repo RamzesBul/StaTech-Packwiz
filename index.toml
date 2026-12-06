@@ -11933,7 +11933,7 @@ metafile = true
 
 [[files]]
 file = "mods/botania-sable-compat.pw.toml"
-hash = "3b5d021b5fb6ba9c3a930da6eeb1ab1800161106a0cb54d9806dc24054dd7a55"
+hash = "3d5e0524c549ffdc489e3598dc9701c3b27909cb35f6065a95422b9f7eaa1110"
 metafile = true
 
 [[files]]
@@ -12063,7 +12063,7 @@ metafile = true
 
 [[files]]
 file = "mods/contraption-lights.pw.toml"
-hash = "2df416a6085c606e34e578d87bf6132e1f8afe28a6dc8ec716f1857b2380789e"
+hash = "0dfc93e7eb989c17cca64d93d1070cd9b3829083cfe333f8c49e595c133047d8"
 metafile = true
 
 [[files]]
@@ -13222,12 +13222,12 @@ metafile = true
 
 [[files]]
 file = "mods/spectral-decorations.pw.toml"
-hash = "33771e7e0e7f49354abed3474dc56fdb7169722d1b3639e61782b4ac6d40fbb2"
+hash = "1f8e9947f158e4de2d8aa518e7d35bf7f78a666b7bf177f63efebd5eb365c59b"
 metafile = true
 
 [[files]]
 file = "mods/spectrum.pw.toml"
-hash = "54a4b264c0c1d7bdcf184b44943b758ddbacc1a681071faf92012576afc865f4"
+hash = "e28169bb07dcab00907fe12ba4cec8573b678c8dd3e4346a9a23a38c4998cbd4"
 metafile = true
 
 [[files]]
@@ -13242,7 +13242,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "3158676347e270f76f80a769da3b92615c49e5e369469b35c1b5a26dcb717834"
+hash = "2dead5a3f4123fe3ba59a5679760dbed595fcdc39293d9ff8fa51d5055635489"
 metafile = true
 
 [[files]]
@@ -13392,7 +13392,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "07f489ba1ddedf5011833c8b5c069522d214dcef8c45e878251ed7dec4e6802b"
+hash = "9501d47d9d0611f33cff20f85e66dea03855524bf256e6a8543684109e58782e"
 metafile = true
 
 [[files]]

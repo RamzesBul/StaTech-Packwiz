@@ -1,8 +1,8 @@
 name = "Spectrum Botania Fix"
-filename = "spectrum-1.13.1-1.21.1-neo-botania-fix.jar"
+filename = "spectrum-1.13.1-1.21.1-neo-botania-fix.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "e4fa405fd2c985952cf37561d04156bb9f49bd5376e41c1d50e8069431a96dfc"
-url = "https://github.com/RamzesBul/Spectrum_Botania_Fix/releases/download/1.13.1-botania-fix.2/spectrum-1.13.1-1.21.1-neo-botania-fix.jar"
+hash = "c81d005d2c436102d2af7196dcb392ae323053c267f9c245be06a1576c567322"
+url = "https://github.com/RamzesBul/Spectrum_Botania_Fix/releases/download/1.13.1-botania-fix.3/spectrum-1.13.1-1.21.1-neo-botania-fix.3.jar"

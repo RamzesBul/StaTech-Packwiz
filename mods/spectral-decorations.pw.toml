@@ -1,13 +1,12 @@
 name = "Spectral Decorations"
-filename = "SpectralDecorations-1.10.1-1.21.1-neo.jar"
+filename = "SpectralDecorations-1.12.0-1.21.1-neo.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5cc1f1bd800890e6b790422999912299e3832a52"
-mode = "metadata:curseforge"
+hash = "c89fb48cf7cc343fb408d29d5ff32d5632f082fd"
+url = "https://cdn.modrinth.com/data/OtSTiI0D/versions/yjDBtCL5/SpectralDecorations-1.12.0-1.21.1-neo.jar"
 
-[update]
-[update.curseforge]
-file-id = 9071776
-project-id = 990498
+[update.modrinth]
+mod-id = "OtSTiI0D"
+version = "yjDBtCL5"
