@@ -7734,7 +7734,7 @@ hash = "2810817c2035b75ef6faffb318a432843dbcc8a224c660e1d5dbb4c7bc976201"
 
 [[files]]
 file = "kubejs/data/c/tags/block/storage_blocks.json"
-hash = "90f64795369bfdca55eb0da5cb5909038d6939425784732fd5eafaa13714a1d3"
+hash = "8f574cd187b5b12d604b5dcff0584e749e32f34b39c55f2e43fe1872edd89566"
 
 [[files]]
 file = "kubejs/data/c/tags/block/storage_blocks/acrylonitrile_butadiene_styrene.json"
@@ -7759,6 +7759,42 @@ hash = "66ef67fd4644e6393f8a5e2b11013262f717c05b91ff9d21cc37ab0b492b1765"
 [[files]]
 file = "kubejs/data/c/tags/block/storage_blocks/ostrum.json"
 hash = "d5f2084b56efea923e98cf6c8aaf12b52d55615084dfb27fc56396083317d70c"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/polytetrafluoroethylene.json"
+hash = "aba9a159130d427d5480bfb177e8241c5c80cf15c66031d6c851d1892f72c6b8"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_calorite.json"
+hash = "c5eae1784d9a3e4837c6f2c020513dbe881f723a44f9d2241f105190faa8345b"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_cobalt.json"
+hash = "0ffb74a538cad03acdf08029a61b14bd321f711be4b65cc7e78a82945c6104fd"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_desh.json"
+hash = "6dbb2054c879228d57470c8c8ab45dbb428eb0fd309179dc367a4414d0307edc"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_fluorite.json"
+hash = "f8471a109a8beb30cec20d703ba32e4a6738347a454e8de4cb5e424a6d8234dc"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_kernite.json"
+hash = "2b69d86840d327e7fa44c852e14922b76254f0adc940013746915af5fc699999"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_moon_ice.json"
+hash = "5370096e5b6888fb089d95bc899a3147fb00b20478122c1e1595fb71425b2e38"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/raw_ostrum.json"
+hash = "49e342d635f183265bed9baca872f222470d0a0327e417718fc8f2befd3b4498"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/tungstensteel.json"
+hash = "bc615d01d019b368cf82510104fdbda933c50d33a718622c2c96d3f7e8fca59c"
 
 [[files]]
 file = "kubejs/data/c/tags/item/ores.json"
