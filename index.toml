@@ -650,35 +650,35 @@ hash = "52182908f816c899214e4db9f0ebcc2c969fe281d30d42b35f668c2a7c9432a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/1__getting_started.snbt"
-hash = "f7003c21723646e610eff359d63610d5f585cf2a3a0a659d51a4d4049e9e757d"
+hash = "509c41f988b2a3aeb97a0c202b0d7dbe68328ac870f59f9aefc9eab6ead7794b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/2__steam_age.snbt"
-hash = "9e7f78facc5fc3918d80d82a2e4cd94069532ac7d2cdd27e83b47c7c5488fc51"
+hash = "a380463c504d91e53dfb8ed9af8a1d1d3add76cb40d011f8d16a8b0ab13d32c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3__electrical_age.snbt"
-hash = "22a85b20a50251d9eb3561b542c83a2dfaa4e7b81487254bcd7ebec7efadc7d6"
+hash = "1ee17de4f0cfa805655b09e10c6157e43cfe7d131a35b85808faa434ed02a427"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/4__adv_electronics.snbt"
-hash = "d4ee638b9db34beea9d3661b23d31e9ea557e76b4c09b9dddfe36c5006f425e4"
+hash = "8a76d9b6a18fd0b0295f4a2a01926e17313cc16a6f4727fab8d337406e5ad6a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5__digital_age.snbt"
-hash = "632b8439c76812e221fa66d4c185d4e8bc328d2bc00082f4a87ccdf05f314414"
+hash = "e73bb46f92b67b6659fe6c240001dbf36ca74f12d189d231a4e3f467f8c69acd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/6__space_age.snbt"
-hash = "c49ab93f917f0177e2a62a8ab6154f45abbd5f5000243a90a538c566679a6318"
+hash = "071c71ef682591501e0bec15d0f83ddc7a54eb785708760f64ee0325ce3df5cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/7__nuclear_age.snbt"
-hash = "ea617d331193c87922ea4e745613df1ab4a8578b6003ec32c71558d4dba0948a"
+hash = "5205d299ec58f3661ab2a93aab3d62fe8851f4ae0a5a6541e2db851a01131498"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/8__quantum_age.snbt"
-hash = "fb53ea6a22a4b70c92f26da21f106742ba35f9d66fa4810e82560271491fd580"
+hash = "41894c5270a1bee44554f7fb87a478700d8017a73cf121d1bf2cb934f6e5bde7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/artifacts.snbt"
@@ -686,11 +686,11 @@ hash = "d8da745cd9bc546d5192c0961619d5c702e0fb780dfadb73030b3f6bea80ccca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "faa1d3faaac52209279f93c67d689b6f74d3c87686e9aad3a87b032959a18dc9"
+hash = "c15c0d7f2d44c7177def95cf35bbae13c26e0b8c3e19096a099dfe47aab9605e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/spectrum.snbt"
-hash = "39ebb6d467931b12a5162b74a426ee9300cc68498693c5ce3e3dcc3932c16c74"
+hash = "4827ad3ed261cecaacf78a71314f13ffa7ea59323978dbb693b12ff0e3728fa4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/utilities.snbt"
@@ -710,91 +710,91 @@ hash = "4061415b2b28a9009ace7c24e566c68c6cb325ce7ef8a7d6dbe77f89180d3d08"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d3bc8c9285f74c43bd7621dbf4c48fa47d55e76ef0e00ea0ace77edd5e500789"
+hash = "2545acddcb766e74e05df8400c77598d4e37369418e48156447d2673ffaaf1d2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/03bb29b3440fae7d.snbt"
 hash = "19cc42a865be0227df9ae8ac2d33758470e0eaf51ec12e439e71b946b6c6428f"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/0542C9BA02BA96DC.snbt"
-hash = "e98a082bfb4bd709b3fdaa148b0f35a5b6f5d399cfcc26acc475e7333aaf52e4"
+file = "config/ftbquests/quests/reward_tables/0542c9ba02ba96dc.snbt"
+hash = "c8b5168a44e4b2bbe3c6f439bf99686beaee1370185164754188b7faf831dcde"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/0A6132BE8A6F09B2.snbt"
-hash = "72f5618d306eb558c5417662419ace7fddd71ac663915b9ba2be483a0bb94354"
+file = "config/ftbquests/quests/reward_tables/0a6132be8a6f09b2.snbt"
+hash = "7c328fbd8b2292209f6ffb4fd6c5f2e1c1b2f7607771202da4177aef312307d4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/1198542fbd7643c6.snbt"
 hash = "b3d60cbf2d0db3702eef1664c5daa2b0bcab920ba54e790ae4ee64de64f7dc82"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/18F2AF94B48D4DF8.snbt"
-hash = "2f377e5bc5ab49b46dc34a9f602349a9f2cdf8b6e7809cd847ba39d6869b786b"
+file = "config/ftbquests/quests/reward_tables/18f2af94b48d4df8.snbt"
+hash = "1edad25db92e2750e60b0712bb655fce60995f0d53b701c7f4794ad4c33e7919"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/2255F034A97A6FB8.snbt"
-hash = "b0e92b5b86d1ced22d2837e1218afca936f93d623210c4e23d0b6159a476f78e"
+file = "config/ftbquests/quests/reward_tables/2255f034a97a6fb8.snbt"
+hash = "d4f665a130b1313632ca05812c4a4328fbcd1bc7c3fe866f873f5dc18e722a54"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/2F502BDF8D994F1C.snbt"
-hash = "7f94f715319e8247ff64bfd31df8b4517cd055fcc1e0dd45c9275118656bc2e2"
+file = "config/ftbquests/quests/reward_tables/2f502bdf8d994f1c.snbt"
+hash = "13df305753852c2fcacaca58346d3f50fcbbce9a1f33cfce1aa56cbd9c0e297d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/2f66aa24255bfd5c.snbt"
 hash = "fa2bfa876a872980982f9b13a1c10d15a37e88310339b544f1a9bd348f72f039"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/3F2D2002330BF061.snbt"
-hash = "0ffeeb28a23f23cf551a0db6e43ea159398ae57c0c8d3a17d3ece2e047f80c39"
+file = "config/ftbquests/quests/reward_tables/3f2d2002330bf061.snbt"
+hash = "55671f1b3bc8c200bd6feb839d2fea5c6c8371cf6252cb1000dee0e20b2caef5"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/40FCC69B94987C7D.snbt"
-hash = "fbc4cf770b090992cce8a70f641905b99ac2740ea119574561e7b6cfa1900b22"
+file = "config/ftbquests/quests/reward_tables/40fcc69b94987c7d.snbt"
+hash = "35c3c57cd690c840ecf2c48145d3999bfb75bd09c3af9ff61c3586da8b3597f9"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/41DD2BDE1565DF69.snbt"
-hash = "78289d4c868fc44fab57007f851d92825bca911d843b89395cc7e16b30f19fe3"
+file = "config/ftbquests/quests/reward_tables/41dd2bde1565df69.snbt"
+hash = "6d47b8f82e8078316222fdb6494a63abe49b0cd439302cf72841885257a09ff2"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/4464DD5400E19514.snbt"
-hash = "4e2e1a4bbf317b9cad919e6a3194e0881218ede8aaa78e02fd4b47de9e1aac6e"
+file = "config/ftbquests/quests/reward_tables/4464dd5400e19514.snbt"
+hash = "e46ca37fcecb482cd75262a2aa6637554864ce3bd479e213a8697d0f7b0a6643"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/4F2FDA050E3198FB.snbt"
-hash = "69de17c83417e22dda6e82172070a61ce936fffa80f8981b9e4477f7f1a343fd"
+file = "config/ftbquests/quests/reward_tables/4f2fda050e3198fb.snbt"
+hash = "e3414085aeef795e74c9be3421e2efdb57005920b6c3ed1f20026088a95de66e"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/4FF996FCA60C84B1.snbt"
-hash = "d1b5ad73af5ce3b63e45bf2d5dd9afa22f640c47ad15b1c32800c128aed16dee"
+file = "config/ftbquests/quests/reward_tables/4ff996fca60c84b1.snbt"
+hash = "0e394d656f48a0073afa9466e240a72fc9c185b6ce7f0a221060d54d86a3e20a"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/5233A62137234078.snbt"
-hash = "a9ea47dd42ff5a8d4880c4458be0de5173d0e4813f81cd9ddb521184c558698d"
+file = "config/ftbquests/quests/reward_tables/5233a62137234078.snbt"
+hash = "0e4cb1656ff094e2ee5a0455072e96d4ec73071ac7bb734b67165634aad72c8c"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/53065BFDF3919B03.snbt"
-hash = "7bcd064a2ac28389ce1af21ce2f676653b8fbba8ded498c099b8dd929a4b0b2c"
+file = "config/ftbquests/quests/reward_tables/53065bfdf3919b03.snbt"
+hash = "1d1f671e164314180d1868edad360f6f312f965f1c8dc3569019c7053b464dec"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/5ACDBEDB4781E427.snbt"
-hash = "42bbe097bb3647867090c381375422887d5f45f1929397f350772cc078b267ea"
+file = "config/ftbquests/quests/reward_tables/5acdbedb4781e427.snbt"
+hash = "ec916509c49207206b4c6d8d0ad37086cff9aba771182e11e05db9c373af9f76"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/6289A7DB88067807.snbt"
-hash = "1a64ccd9ff8f8a65d8a30af57a5a16281420a906e14c46dad29da6003fcbb394"
+file = "config/ftbquests/quests/reward_tables/6289a7db88067807.snbt"
+hash = "ad7fa28deeb704d9f941aa372d613a69c4ee8db5185c8ac8fc4ac2413417ca51"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/736BA46BEFDC2345.snbt"
-hash = "49cd0fade98e5aa8dfb2598d2046d1c94f82c5c37d4d5f20c9d199486866bf1e"
+file = "config/ftbquests/quests/reward_tables/736ba46befdc2345.snbt"
+hash = "0ab880a1c42327a55f324a6b89b6bd0c81c12bce77aaf6b2ae43db42aef79932"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/7A477A4581AD9876.snbt"
-hash = "2b9de78fbbced21a01f506744297fbe9413b412fae02d3fbafdad720e7e5dcf1"
+file = "config/ftbquests/quests/reward_tables/7a477a4581ad9876.snbt"
+hash = "2ea02dda9ff7d761b0089637e080222a258ec9d7de392d626fee57fa9e6f9420"
 
 [[files]]
-file = "config/ftbquests/quests/reward_tables/7B2CF4DBF160E6E2.snbt"
-hash = "197186e01e3b9584dadafb223284514ed2d5e21ac07dd76b23a2be80c0981904"
+file = "config/ftbquests/quests/reward_tables/7b2cf4dbf160e6e2.snbt"
+hash = "c6cdb29f144533a9e0404cb78071f2bbbe0ba61d68c0bd5ccc7183be96c3acaf"
 
 [[files]]
 file = "config/ftbranks-pack.snbt"

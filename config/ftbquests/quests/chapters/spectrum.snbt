@@ -96,7 +96,7 @@
 			rewards: [
 				{
 					id: "351831F078BFB964"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -206,7 +206,7 @@
 			rewards: [
 				{
 					id: "2E42D0A394B90536"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -397,7 +397,7 @@
 			rewards: [
 				{
 					id: "73C2CCC5703ACDE7"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -503,7 +503,7 @@
 			rewards: [
 				{
 					id: "34787BAC62261F53"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -608,7 +608,7 @@
 			rewards: [
 				{
 					id: "4EA90E89739B06AA"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -633,7 +633,7 @@
 			rewards: [
 				{
 					id: "33868E54483A24C1"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -667,7 +667,7 @@
 				}
 				{
 					id: "56D429D0BAFEFB81"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -748,7 +748,7 @@
 				}
 				{
 					id: "273899F816BBE234"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -865,7 +865,7 @@
 				}
 				{
 					id: "3CEC53F5FCD29A08"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -889,7 +889,7 @@
 			rewards: [
 				{
 					id: "3F3CFFED8A7AB991"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -923,7 +923,7 @@
 				}
 				{
 					id: "454E16106D6A7D15"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -950,7 +950,7 @@
 			rewards: [
 				{
 					id: "0E6051C1EEA492C8"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1027,7 +1027,7 @@
 			rewards: [
 				{
 					id: "057E53F8B42B4D41"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1051,7 +1051,7 @@
 			rewards: [
 				{
 					id: "3C5A0613F7720197"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1249,7 +1249,7 @@
 			rewards: [
 				{
 					id: "6CDC77371B776F8A"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -1281,7 +1281,7 @@
 				}
 				{
 					id: "12A2614D9D210D72"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1400,7 +1400,7 @@
 				}
 				{
 					id: "50DF9B54F3DAFE26"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1539,7 +1539,7 @@
 			rewards: [
 				{
 					id: "568E5EF874A1F773"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -1625,7 +1625,7 @@
 				}
 				{
 					id: "554695CF869099D3"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1784,7 +1784,7 @@
 				}
 				{
 					id: "7BD39C2012D18E5A"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1817,7 +1817,7 @@
 				}
 				{
 					id: "38C73E2062A37CB2"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1898,7 +1898,7 @@
 				}
 				{
 					id: "2E44117FCB6C54B2"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -1929,7 +1929,7 @@
 				}
 				{
 					id: "40B7FE3F45AE01A1"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2005,7 +2005,7 @@
 				}
 				{
 					id: "0D4FB62A0D5DD255"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2151,7 +2151,7 @@
 				}
 				{
 					id: "0A601A7021CAA75A"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2301,7 +2301,7 @@
 				}
 				{
 					id: "55A65D24FB9E3A6F"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2376,7 +2376,7 @@
 			rewards: [
 				{
 					id: "4051D1AE3BFE3967"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2507,7 +2507,7 @@
 			rewards: [
 				{
 					id: "20E070645A8FF175"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2541,7 +2541,7 @@
 				}
 				{
 					id: "0B91586809353078"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2597,7 +2597,7 @@
 			rewards: [
 				{
 					id: "6D95643722517E3F"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -2620,7 +2620,7 @@
 			rewards: [
 				{
 					id: "0ACFDDD0ED6F2F29"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2645,7 +2645,7 @@
 			rewards: [
 				{
 					id: "3333D7CBA29E81B4"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2669,7 +2669,7 @@
 			rewards: [
 				{
 					id: "5FAEF7BC700FE8AD"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2703,7 +2703,7 @@
 				}
 				{
 					id: "3B1E5FA83957D2D4"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2751,7 +2751,7 @@
 				}
 				{
 					id: "32AE578ACA56F1CD"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2799,7 +2799,7 @@
 				}
 				{
 					id: "1EE29A5E15DDD9A2"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -2848,7 +2848,7 @@
 			rewards: [
 				{
 					id: "74002D3F95DC3A07"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2882,7 +2882,7 @@
 				}
 				{
 					id: "4D1A82CAB5485C28"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2906,7 +2906,7 @@
 			rewards: [
 				{
 					id: "0B7BA6407C7F92B6"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -2940,7 +2940,7 @@
 				}
 				{
 					id: "48C7C1C770D05778"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3017,7 +3017,7 @@
 				}
 				{
 					id: "58A61485332FC38B"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3050,7 +3050,7 @@
 				}
 				{
 					id: "69D0E5AE675DCF88"
-					table_id: 5982570301279542019L
+					table_id: 8375557127772203091L
 					type: "random"
 				}
 				{
@@ -3083,7 +3083,7 @@
 				}
 				{
 					id: "7E1851FE76F05D8F"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3127,7 +3127,7 @@
 				}
 				{
 					id: "78337A2DD551BBB7"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -3175,7 +3175,7 @@
 				}
 				{
 					id: "5A43B83D9538D3F4"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3224,7 +3224,7 @@
 				}
 				{
 					id: "2591DC4D4417045E"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3265,7 +3265,7 @@
 			rewards: [
 				{
 					id: "4B0B7784E1980320"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3299,7 +3299,7 @@
 				}
 				{
 					id: "643696B796C42066"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3364,7 +3364,7 @@
 				}
 				{
 					id: "45694F3E3F67FF95"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3414,7 +3414,7 @@
 				}
 				{
 					id: "7B910D143D70BB21"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3480,7 +3480,7 @@
 			rewards: [
 				{
 					id: "3E3C6A45FB02D562"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3545,7 +3545,7 @@
 				}
 				{
 					id: "0C40C85F0F14F821"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3579,7 +3579,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "788F4FD6CD06073E"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3890,7 +3890,7 @@
 			rewards: [
 				{
 					id: "7DAB51FC78ABF020"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3946,7 +3946,7 @@
 			rewards: [
 				{
 					id: "065162F94EC80191"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -3993,7 +3993,7 @@
 				}
 				{
 					id: "58DEF61F09263A65"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
@@ -4026,7 +4026,7 @@
 				}
 				{
 					id: "22A7DA4CD4C019C0"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4075,7 +4075,7 @@
 				}
 				{
 					id: "43AA162BA7C5AE3C"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4107,7 +4107,7 @@
 				}
 				{
 					id: "027DAA5E54EF28F8"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4130,7 +4130,7 @@
 			rewards: [
 				{
 					id: "1104B8C1E2ADB439"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4265,7 +4265,7 @@
 			rewards: [
 				{
 					id: "0382FF34906BBE2A"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4350,7 +4350,7 @@
 				}
 				{
 					id: "49C55FBA74852BE2"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4572,7 +4572,7 @@
 			rewards: [
 				{
 					id: "6A0F0F67F97B1FFB"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4604,7 +4604,7 @@
 				}
 				{
 					id: "32DDA75D46B7F24C"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4645,7 +4645,7 @@
 				}
 				{
 					id: "3A3B672AB195843B"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4738,7 +4738,7 @@
 			rewards: [
 				{
 					id: "3CC0632B498BD3D6"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4797,7 +4797,7 @@
 				}
 				{
 					id: "64EBEE752170E2A7"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4820,7 +4820,7 @@
 			rewards: [
 				{
 					id: "396DAB667AA2311B"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4854,7 +4854,7 @@
 				}
 				{
 					id: "255EAA7089A83396"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4948,7 +4948,7 @@
 				}
 				{
 					id: "5A2BF5E6B9EDDA23"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -4992,7 +4992,7 @@
 				}
 				{
 					id: "024E9337CE245943"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5065,7 +5065,7 @@
 				}
 				{
 					id: "51943ABC3F79D379"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5106,7 +5106,7 @@
 				}
 				{
 					id: "601E87C7D8AED5B5"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5186,7 +5186,7 @@
 			rewards: [
 				{
 					id: "768E80E7A60FC74D"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5220,7 +5220,7 @@
 			rewards: [
 				{
 					id: "6F3FB94D36159AB6"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5254,7 +5254,7 @@
 				}
 				{
 					id: "7F6F125B521A19A4"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5287,7 +5287,7 @@
 				}
 				{
 					id: "28A42EDD93D115FC"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5364,7 +5364,7 @@
 			rewards: [
 				{
 					id: "5F4DB3E79B761C49"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5414,7 +5414,7 @@
 			rewards: [
 				{
 					id: "7C8F3AC6619AB83B"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5447,7 +5447,7 @@
 				}
 				{
 					id: "5C1700AF581FE50C"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5486,7 +5486,7 @@
 			rewards: [
 				{
 					id: "72254CF26E6711DA"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5519,7 +5519,7 @@
 				}
 				{
 					id: "0E464D101A0AA65E"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5554,7 +5554,7 @@
 			rewards: [
 				{
 					id: "4C7B4E88769D8F3A"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5587,7 +5587,7 @@
 				}
 				{
 					id: "7F3E48ABD54A6859"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5628,7 +5628,7 @@
 				}
 				{
 					id: "002DEF095CA8EB2C"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5651,7 +5651,7 @@
 			rewards: [
 				{
 					id: "12451A1D80A2A2AF"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5683,7 +5683,7 @@
 				}
 				{
 					id: "7A8DEFB929A5A823"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5774,7 +5774,7 @@
 				}
 				{
 					id: "3EB8D43749822801"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5823,7 +5823,7 @@
 				}
 				{
 					id: "0FF3C4804CE3D9BC"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -5846,7 +5846,7 @@
 			rewards: [
 				{
 					id: "32E72112116CC1FC"
-					table_id: 8316921920362390341L
+					table_id: 2428284230187006451L
 					type: "random"
 				}
 				{
@@ -6001,7 +6001,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2CB0E420CE18DBFA"
-					table_id: 8875738191125079778L
+					table_id: 5176951939023336737L
 					type: "random"
 				}
 				{
