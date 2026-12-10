@@ -12338,7 +12338,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "8747d335550407e99cf08a86bcfcdb01b5877c8a647cd71f0ff6731740e661f3"
+hash = "a1a1e64306219206ba26f7a2f44d52afd294d92d2fb2115eb5fb1c1920b09a4b"
 metafile = true
 
 [[files]]
@@ -13392,7 +13392,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "9501d47d9d0611f33cff20f85e66dea03855524bf256e6a8543684109e58782e"
+hash = "76d47acba3d537797a0b1145024c062e0ad4ce9ef39df953086dcbaa5ce78da2"
 metafile = true
 
 [[files]]
