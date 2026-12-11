@@ -157,9 +157,15 @@ if (Platform.isLoaded('cbc_enhanced_shells')) {
         }
 
         // -- NUCLEAR AGE: MI Assembler -- //
-        ['nuke_shell', 'nuke_shell_mk2', 'h_bomb_mini_shell', 'h_bomb_shell'].forEach((id) =>
-            event.remove({ id: es(id) })
-        );
+        const enableNuclearShellRecipes = false;
+        const nuclearShells = ['nuke_shell', 'nuke_shell_mk2', 'h_bomb_mini_shell', 'h_bomb_shell'];
+        nuclearShells.forEach((id) => event.remove({ id: es(id) }));
+
+        // Keep the custom recipes below for re-enabling later.
+        if (!enableNuclearShellRecipes) {
+            nuclearShells.forEach((id) => event.remove({ output: es(id) }));
+            return;
+        }
 
         assembler(event, st('nuke_shell'), 64, 600,
             [

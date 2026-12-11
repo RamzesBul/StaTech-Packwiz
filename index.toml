@@ -346,7 +346,7 @@ hash = "5c311827c981018dbaf92139fae10da846bd0f29c4d34a12a7d71abd619a9822"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "81055dabee9f5b9759d15b5ce94252bcf6caacbd73523a4df390c2c838776f6d"
+hash = "e5c1e1cfd2d886bd733ff426475945a5a06a0025035117d7c67fe1b9f9b666c8"
 
 [[files]]
 file = "config/create_central_kitchen-common.toml"
@@ -367,6 +367,10 @@ hash = "b26137e74b720b8f8d7960800574af738b438d2204b21066468cc7ebf333ed9b"
 [[files]]
 file = "config/create_high_seas-server.toml"
 hash = "36f438a0dc86a8a31ed835325ed1f1da1fc934b7d9a4be047378da7d1682dc71"
+
+[[files]]
+file = "config/createbigcannons-server.toml"
+hash = "ed1f99827104bc23ebb8b1fbaa42dd7c298cbd0ac7c7068a115bb8247ffc1e01"
 
 [[files]]
 file = "config/culturaldelights-common.toml"
@@ -11094,7 +11098,7 @@ hash = "f3f47769f21cda81590b6320db8c91869857390796438444adb89b61a383e7d1"
 
 [[files]]
 file = "kubejs/server_scripts/mods/cbc_enhanced_shells.js"
-hash = "2ee14919275d81524e18174d9f8c48662d5b3d8dc28980c8bc8a8fec69d1df1c"
+hash = "1d62050b3582e197553681b4cd7c41546761349f1843d2970bcb278adc5618d6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/chisel.js"
