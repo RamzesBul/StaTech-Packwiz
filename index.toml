@@ -13021,6 +13021,11 @@ hash = "883037b7174529289c9bcc230e9414bcbf9cb58f09c4b2c16db16e93787b817d"
 metafile = true
 
 [[files]]
+file = "mods/ponder-tooltip-fix.pw.toml"
+hash = "9eb2d69488b16f0f4e54b03b096fec44f2dbd88cbdb0946daa56f8e0915de0c3"
+metafile = true
+
+[[files]]
 file = "mods/prickle.pw.toml"
 hash = "eab2f56ff9135b3b7253ea5a73deae2f887e2876f5f0432936044a6e926937b4"
 metafile = true

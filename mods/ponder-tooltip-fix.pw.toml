@@ -1,0 +1,8 @@
+name = "Ponder Tooltip Fix"
+filename = "pondertooltipfix-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Client-Fixes/releases/download/ponder-tooltip-fix-v1.0.0/pondertooltipfix-1.0.0.jar"
+hash-format = "sha256"
+hash = "b10a986ccd56509214c1eaea855101d5007200e7bac2a7ba50557c02dd88edd0"
