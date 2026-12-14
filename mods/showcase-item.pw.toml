@@ -1,13 +1,13 @@
 name = "Showcase Item"
-filename = "showcaseitem-1.21.1-1.1.0.jar"
+filename = "showcaseitem-1.21.1-1.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3c002b0da441a752c83a2282730a1ce597a4018f"
+hash = "3e91c5a16b87ae5bb92b72d72b6050f3de1dda9b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6426184
+file-id = 10200566
 project-id = 627196

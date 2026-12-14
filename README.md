@@ -1,6 +1,6 @@
 # StaTech Industry 2 - Packwiz
 
-Unofficial server pack based on [StaTech Industry 2 2.0.7-hotfix](https://github.com/TheStaticVoid/StaTech-Industry/releases/tag/2.0.7-hotfix) by staitc, Purple Dino, and GronkDev. The original pack artwork is used for the launcher icon.
+Unofficial server pack based on [StaTech Industry 2 2.0.8](https://github.com/TheStaticVoid/StaTech-Industry/releases/tag/2.0.8) by staitc, Purple Dino, and GronkDev. The original pack artwork is used for the launcher icon.
 
 1. Download the [Prism Launcher ZIP](https://raw.githubusercontent.com/RamzesBul/StaTech-Packwiz/main/prism/StaTech%20Industry%202%20-%20Packwiz.zip).
 2. In Prism Launcher, choose **Add Instance → Import** and select that ZIP.
