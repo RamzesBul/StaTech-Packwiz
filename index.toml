@@ -12282,7 +12282,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "a98d76a3e19c22ce1fef305ba1a0b83d20cda1f529449836390ca9cd8a637075"
+hash = "f908b294602ba0720abb1b263ccdb8219d2fd901b280090268f010d744ae3070"
 metafile = true
 
 [[files]]
