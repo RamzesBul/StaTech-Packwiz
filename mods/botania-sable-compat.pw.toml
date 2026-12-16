@@ -1,8 +1,8 @@
 name = "Botania Sable Compat"
-filename = "botania-neoforge-1.21.1-457-sable.2.jar"
+filename = "botania-neoforge-1.21.1-457-sable.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha256"
-hash = "6a8924693addb77ed57234db41ed9cb5479e2672880edf536bc0192489322fa5"
-url = "https://github.com/RamzesBul/Botania_Sable_Compat/releases/download/457-sable.2/botania-neoforge-1.21.1-457-sable.2.jar"
+hash = "3a0c8cbb3b7487558c33506929e6a3ff8ab74fc247f78d4d3efb1ecbe427e078"
+url = "https://github.com/RamzesBul/Botania_Sable_Compat/releases/download/457-sable.3/botania-neoforge-1.21.1-457-sable.3.jar"

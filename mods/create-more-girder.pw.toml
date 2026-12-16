@@ -1,0 +1,12 @@
+name = "Create: More Girder"
+filename = "create-more-girder-2.3.0-neo.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "32a50bbb067b1d757d2475eb8e92810318ccc3db"
+url = "https://cdn.modrinth.com/data/sPg2LVAd/versions/24zvpwoC/create-more-girder-2.3.0-neo.jar"
+
+[update.modrinth]
+mod-id = "sPg2LVAd"
+version = "24zvpwoC"
