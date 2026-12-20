@@ -12536,6 +12536,11 @@ hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
 metafile = true
 
 [[files]]
+file = "mods/figura.pw.toml"
+hash = "105c305d7c3dfe0887d0155f88e1f650f864dea3ef64afc0b9b59d7ce91e4c35"
+metafile = true
+
+[[files]]
 file = "mods/flickerfix.pw.toml"
 hash = "53407b14cb4227c53f9b26e8ce6e164058e349a76f444fce20130fd0d7407f65"
 metafile = true
