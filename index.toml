@@ -12087,7 +12087,7 @@ metafile = true
 
 [[files]]
 file = "mods/contraption-lights.pw.toml"
-hash = "0dfc93e7eb989c17cca64d93d1070cd9b3829083cfe333f8c49e595c133047d8"
+hash = "c79144c321140392ab90ed19f39dc3c29b06863f98eea168042ee5f77f07f656"
 metafile = true
 
 [[files]]
@@ -13441,7 +13441,7 @@ metafile = true
 
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
-hash = "3db4ed7b7c7f5bb001bae3f2d6396c44e6098e1e853e808f9824259997c5b5ad"
+hash = "d64def1c3f6a1fc49581610bba0d9c563a0b307fc18f44b3b529025f04e7c860"
 metafile = true
 
 [[files]]
