@@ -11073,6 +11073,10 @@ file = "kubejs/server_scripts/dev.js"
 hash = "e98fbd6205f5d446657ab078991389b3daf56300e16bd8a9df0d03b509c576f1"
 
 [[files]]
+file = "kubejs/server_scripts/disable_space_mining.js"
+hash = "0038bae3609051ef5e2a7afdfc6141aaf686be7cd200eb8b0a903eac6297e2ff"
+
+[[files]]
 file = "kubejs/server_scripts/hidefromEMI.js"
 hash = "d7b822fe1a07487f473a5d9770981b84daf8be7f8c36478833df2e24d00567a3"
 
