@@ -1,12 +1,12 @@
-name = "Steam 'n' Rails Neoforge"
-filename = "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar"
+name = "Create: Steam 'n' Rails"
+filename = "Steam_Rails-1.8.2+neoforge-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4"
-url = "https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2%2Bneoforge-mc1.21.1.jar"
+hash = "42dde165eb6f6539b9ca3eca6060db6912d5db40"
+url = "https://cdn.modrinth.com/data/ZzjhlDgM/versions/l00Hjetd/Steam_Rails-1.8.2%2Bneoforge-mc1.21.1.jar"
 
 [update.modrinth]
-mod-id = "L3Jv0QZI"
-version = "czVeSmZo"
+mod-id = "ZzjhlDgM"
+version = "l00Hjetd"

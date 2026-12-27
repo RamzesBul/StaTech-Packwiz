@@ -1,12 +1,12 @@
 name = "Create: Loconautics"
-filename = "loconautics-0.1.4BETA.jar"
+filename = "loconautics-0.1.5BETA.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d79a687e210fa889a62d5b282ad4e48604d9732d"
-url = "https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar"
+hash = "faee1b1be2404976b6cc5857432afa0a2752cd97"
+url = "https://cdn.modrinth.com/data/VeDZqxHa/versions/dG5XuXq7/loconautics-0.1.5BETA.jar"
 
 [update.modrinth]
 mod-id = "VeDZqxHa"
-version = "UFlwCsft"
+version = "dG5XuXq7"

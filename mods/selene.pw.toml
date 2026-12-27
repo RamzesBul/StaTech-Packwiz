@@ -1,13 +1,12 @@
 name = "Moonlight Lib"
-filename = "moonlight-1.21.1-3.9.5-neoforge.jar"
+filename = "moonlight-1.21.1-3.9.9-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d9162d7b1f102188a253c91a38ad30395fe364ff"
-mode = "metadata:curseforge"
+hash = "8c7172db5247c06d7ca47c8863a66c3827e835bc"
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/vTcxyqHZ/moonlight-1.21.1-3.9.9-neoforge.jar"
 
-[update]
-[update.curseforge]
-file-id = 10240281
-project-id = 499980
+[update.modrinth]
+mod-id = "twkfQtEc"
+version = "vTcxyqHZ"
