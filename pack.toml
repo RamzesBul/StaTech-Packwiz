@@ -1,12 +1,12 @@
 name = "StaTech Industry"
 author = "staitc, Purple Dino, & GronkDev"
-version = "2.0.8-rb.7"
+version = "2.0.8-rb.8"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "822aeb98ff7659d36324198f0ed135f83b767f59a95bc5eabebfe4c425d1c6a4"
+hash = "84ec4b41ad867c9f9688c3cfcbc8c89b1ef05376339f455bab1f44815f42fda2"
 
 [versions]
 minecraft = "1.21.1"

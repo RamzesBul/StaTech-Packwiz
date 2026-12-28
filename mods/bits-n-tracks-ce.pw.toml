@@ -1,12 +1,12 @@
 name = "Create: Bits 'n' Tracks Community Edition"
-filename = "bits_n_tracks-3.1.0.jar"
+filename = "bits_n_tracks-3.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b475d00624dd4be7f6027e4caca56d95ca32ebd1"
-url = "https://cdn.modrinth.com/data/g9koB07q/versions/tLjuPKdl/bits_n_tracks-3.1.0.jar"
+hash = "2c47ea78150a8202d6ff9815f4bd900204b56f58"
+url = "https://cdn.modrinth.com/data/g9koB07q/versions/pm4o1EDD/bits_n_tracks-3.2.0.jar"
 
 [update.modrinth]
 mod-id = "g9koB07q"
-version = "tLjuPKdl"
+version = "pm4o1EDD"
