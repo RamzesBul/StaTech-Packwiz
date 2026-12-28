@@ -33,3 +33,4 @@ earlyWindowSquir = false
 [dependencyOverrides]
 	mi_tweaks = ["+extended_industrialization", "+xtonesreworked"]
 	create_enchantment_industry = ["+create"]
+	createdeco = ["+create"]
