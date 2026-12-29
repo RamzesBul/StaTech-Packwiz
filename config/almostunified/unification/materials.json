@@ -39,7 +39,17 @@
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
-  "ignored_recipe_ids": [],
+  "ignored_recipe_ids": [
+    "botania:marimorphosis/cataclasite",
+    "botania:marimorphosis/fuchsite",
+    "botania:marimorphosis/gneiss",
+    "botania:marimorphosis/lunite",
+    "botania:marimorphosis/mycelite",
+    "botania:marimorphosis/rosy_talc",
+    "botania:marimorphosis/solite",
+    "botania:marimorphosis/talc",
+    "botania:pure_daisy/livingwood_log"
+  ],
   "recipe_viewer_hiding": true,
   "loot_unification": false,
   "ignored_loot_tables": []

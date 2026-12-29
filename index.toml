@@ -282,7 +282,7 @@ hash = "00e7aa414ffdcd7d37a155773d0cfe18dffafa091be212cef4a044f106bc1ca2"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "aab88225ba922d07a43d97e0b4ed48beafcd127a9de3f37f3bd58a482d1162b5"
+hash = "767274a643db4e1298842349dcfc3268031a90574a3199624bd61107b9928b3d"
 
 [[files]]
 file = "config/appliedflowanalytics-server.toml"
@@ -11045,6 +11045,14 @@ file = "kubejs/data/statech/thruster_fuels/mi_pentaborane.json"
 hash = "1662149275f2127101d25527aa06cd0530a39afa64a2e2cbee48207f5d3b0cfa"
 
 [[files]]
+file = "kubejs/data/statech_etcetera_faucet.zip"
+hash = "b3b356fd2cbd63724cc5be10b8a2d7b4f0229afd232874024c569d93a65cbd3e"
+
+[[files]]
+file = "kubejs/data/statech_sable_physics.zip"
+hash = "5530e82b3be21349687cbafd5d700223eba5558fb5b46df9fa8465c7f1bd22ef"
+
+[[files]]
 file = "kubejs/data/supplementaries/loot_table/loot/urn_loot/uncommon.json"
 hash = "8836082e72783f948c40850b10db17c78c88a196375beb2963e87184e86bae1a"
 
@@ -11185,6 +11193,10 @@ file = "kubejs/server_scripts/mods/create_enchantment_industry.js"
 hash = "5c55f488cbc6ac2043dc1fce6143ca2cefdc28e077cde04126e9eb7e979c7591"
 
 [[files]]
+file = "kubejs/server_scripts/mods/create_recipe_compat.js"
+hash = "56465635baefe84724db410c4b17e73212a48c227d5254675aa62000b2be8771"
+
+[[files]]
 file = "kubejs/server_scripts/mods/createaddition.js"
 hash = "11e8b1bb8698138dc0bee5b19b51c61c0d55bf2507dbd573c61599666ce44b17"
 
@@ -11251,6 +11263,10 @@ hash = "d97a6ce29b9d60b12d927c9ca7e65efd94325ce61d670dc96c2a83f3551d6799"
 [[files]]
 file = "kubejs/server_scripts/mods/industrialization_overdrive.js"
 hash = "c4f5efd3b98a1d7b56784ccd367dd352df80c341801f0ffb32dd2eb9d59ff1d3"
+
+[[files]]
+file = "kubejs/server_scripts/mods/industrially_plated_compat.js"
+hash = "c13566b8643dc6dcb5b540c46a607a207e122a404bb5d3c69b5bf320e009ec49"
 
 [[files]]
 file = "kubejs/server_scripts/mods/justhammers.js"
@@ -11449,6 +11465,10 @@ file = "kubejs/server_scripts/mods/nomansland.js"
 hash = "c6bd3e1da0c1751e59e50bbd19063ec7cd317ab15e4868b3da29ad9bee7b70cf"
 
 [[files]]
+file = "kubejs/server_scripts/mods/optional_loot_tables.js"
+hash = "9784dd239bb10a070bcd5a1cd60bd734934fae0707858f92d3f81f66980aa46e"
+
+[[files]]
 file = "kubejs/server_scripts/mods/phantomsutilities.js"
 hash = "e68393c11917b0bb6671fd5ce5defc9016f691a596797ded1102793e1e68eb0b"
 
@@ -11483,6 +11503,10 @@ hash = "1f8c0c3ffd4f72ea9aa17b02554e48b14b57451a4e86db78e0d6da398613df6c"
 [[files]]
 file = "kubejs/server_scripts/mods/staff_of_traveling.js"
 hash = "98d7afb2fffdaebcd7c1040a1ab18e85ee74261d043c002e44365f6e4a07161e"
+
+[[files]]
+file = "kubejs/server_scripts/mods/statech_legacy_data.js"
+hash = "6b7db16be129ac42327286ce1c76aa051dca25ea6219e8527837e6e68ef08921"
 
 [[files]]
 file = "kubejs/server_scripts/mods/tacz.js"
@@ -11870,7 +11894,7 @@ metafile = true
 
 [[files]]
 file = "mods/bad-wither-no-cookie-reloaded.pw.toml"
-hash = "fa68bc1eb6c832087e11a130e589cabeb1a891ea94db8246abd245745556b68d"
+hash = "b6504ddd75d56775ce0ec02bdebe93fd8825d9be9de0fdcb710c48e199639956"
 metafile = true
 
 [[files]]
@@ -11990,7 +12014,7 @@ metafile = true
 
 [[files]]
 file = "mods/capejs.pw.toml"
-hash = "26417511c261edad66f06d6c531bf8db132ce0ef911e67b011d9f764993e6071"
+hash = "6cb4bb929cfa903ce1b8d4853b20882c206c06205c5019130b7ae79950a4c28d"
 metafile = true
 
 [[files]]
@@ -12020,7 +12044,7 @@ metafile = true
 
 [[files]]
 file = "mods/cherished-worlds.pw.toml"
-hash = "e2caa89a5028fea5cb1f002e844b0e91759cbc9969cf0cce1877f329a54e8139"
+hash = "ceb57cecb9a7a6d2226a0f24b69cdf2aa8a97e53f33dc7407d7c404e57ae1dd6"
 metafile = true
 
 [[files]]
@@ -12050,7 +12074,7 @@ metafile = true
 
 [[files]]
 file = "mods/cleanview.pw.toml"
-hash = "2e88106c6fafafe942a31874a101295bd12785dd88d94da479376fa33f7e568c"
+hash = "fc0666b3051c3a570387f06232642828dcbc88bb58eb18558c24acf7132029fd"
 metafile = true
 
 [[files]]
@@ -12115,7 +12139,7 @@ metafile = true
 
 [[files]]
 file = "mods/craft-config.pw.toml"
-hash = "f94187645f255b343258e7c328a8ffb18d7f9b77bddbc0f2a05319bdded00017"
+hash = "2d80401f2d6ecf1984d13055b257835a6eead986f9752d90c1c3cdb2c6ce244a"
 metafile = true
 
 [[files]]
@@ -12400,7 +12424,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi-enchanting.pw.toml"
-hash = "9237b88b063c87c5f4b5a79c5ff8a7c287537f3deabe04027efee8298ac380dd"
+hash = "e5fc842d500bcfc7b82c631150c26a011ee40588676fe85235dba3d009459d3f"
 metafile = true
 
 [[files]]
@@ -12415,7 +12439,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi-professions-emip.pw.toml"
-hash = "754913a9771c3c3a550773c59d7d8c04536585b17ddc8b045ad3af9a11080cf9"
+hash = "5f8a8312a385fa3e76102fe05f975573050641292664923b4db22abf828d2c27"
 metafile = true
 
 [[files]]
@@ -12440,7 +12464,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "4e6870fd802bd7d5c53677f66198f8fa8c62dbc701652b28c7330cc928442c08"
+hash = "f94d9cc7db191f8d9e4b23fcb83df5c5b36fb91570e7b62267661d87635caf3e"
 metafile = true
 
 [[files]]
@@ -12685,7 +12709,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "b308dfacb39de2e41e90ea4e5489d0075b60ed0e3f2a7d4e5d57ea8343db9a57"
+hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
 metafile = true
 
 [[files]]
@@ -12725,12 +12749,12 @@ metafile = true
 
 [[files]]
 file = "mods/irisshaders.pw.toml"
-hash = "763ed0c115b2b9a1e37e38cb153748c9c3f3c31869fd3d56acfaad54c63e78af"
+hash = "bc0ed43619af3b5e453ccb36412d72aef8d066594946a927155d2fbd440e4b40"
 metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "46dd9958bbd704756466fe8942606b5eee969fe90cd6fc3d99ae4df564f580bb"
+hash = "1c5ef293c2dcb6e0a7ae7889eda62b38a0447559d3c4ad60c9e7c462d1a6ef7f"
 metafile = true
 
 [[files]]
@@ -12755,7 +12779,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap-integration.pw.toml"
-hash = "c349640ba67ff19cf816cdb8a2d3b1a701c1b9d1ecb49784290e5a1b3d2f058b"
+hash = "4f959fee0f41b35f67767a3ccca6aecaae120bbfbb923e2cac5253eeb0ac13dd"
 metafile = true
 
 [[files]]
@@ -12765,7 +12789,7 @@ metafile = true
 
 [[files]]
 file = "mods/jump-over-fences-forge.pw.toml"
-hash = "33c677f35f4d1f87cdf68b2d89372d5d6d608dd85291313637221a71bd2faa0e"
+hash = "75631c603e37f8a2be5aaf51843a3485fad26b2d0f92ae8b5e850c714231f973"
 metafile = true
 
 [[files]]
@@ -12965,7 +12989,7 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+hash = "057044d2179d9e10b616ef8fa4cc870ad350842fc5c325ce0b3766160852cd13"
 metafile = true
 
 [[files]]
@@ -12990,7 +13014,7 @@ metafile = true
 
 [[files]]
 file = "mods/norecipeadvancements.pw.toml"
-hash = "a19269746b3ed8929c72da088fd3578e634e20274e24a1f21241dfc93f5ff1ec"
+hash = "613c3e33f10f44e73c020429f188fc653346218c0f3c1d6df29888fc72af20ea"
 metafile = true
 
 [[files]]
@@ -13070,7 +13094,7 @@ metafile = true
 
 [[files]]
 file = "mods/prism-lib.pw.toml"
-hash = "5328219480c6d7aa255c6288f2839b683ffc1bcc52449383244cd11cfbf85f83"
+hash = "f39355b06c16d2161d3e5c0d327effec99af44d49a608f6d52d939827b73d584"
 metafile = true
 
 [[files]]
@@ -13184,7 +13208,7 @@ hash = "e9ee847955be09beda5085328f25d5783c2aa4737f35569c4e3726b642229807"
 
 [[files]]
 file = "mods/simple-discord-rpc.pw.toml"
-hash = "61b5546ef4f36242f32fbe9d3c5fc120a5f7c183a41b281c1113829354493013"
+hash = "d404de58c0ccc04a52a9b8d9540b355ee7a77c9c88c58ab1b4ffbf07d0357e7c"
 metafile = true
 
 [[files]]
@@ -13454,7 +13478,7 @@ metafile = true
 
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
-hash = "d64def1c3f6a1fc49581610bba0d9c563a0b307fc18f44b3b529025f04e7c860"
+hash = "bcf7fd3e608ce2cde93f4376e688c04a57400984122b6bf4f9205f50b808619d"
 metafile = true
 
 [[files]]
@@ -13494,7 +13518,7 @@ metafile = true
 
 [[files]]
 file = "mods/yeetusexperimentus.pw.toml"
-hash = "7c6f2e38a6932f846738747fd6cff3af239748a84e89350f6c967c8ac72a65d6"
+hash = "76b07f47147fb18bb31d8719f9c7beb6622b55f59ae14411c7cf022b4d99d910"
 metafile = true
 
 [[files]]
