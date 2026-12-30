@@ -2,6 +2,13 @@
 
 Unofficial server pack based on [StaTech Industry 2 2.0.9](https://github.com/TheStaticVoid/StaTech-Industry/releases/tag/2.0.9) by staitc, Purple Dino, and GronkDev. The original pack artwork is used for the launcher icon.
 
+## Что изменилось в 2.0.9-rb.2
+
+- Убран Gnetum из-за мерцания чата, полос здоровья, брони и голода. Packwiz удалит мод при следующем запуске.
+- SSRD 2.1.3 исправляет вылет с левититом и проблемы с отображением движущихся конструкций на расстоянии.
+- Create: Enchantment Industry 2.5.5 (бета) позволяет настроить радиус сбора опыта с игрока от 1 до 4 блоков. Исправлен расчёт стоимости печати книг.
+- Vista 7.2.1 добавляет поддержку динамиков Simple Radio и Phonos. BadOptimizations 3.0.3 исправляет совместимость с Puzzles Lib.
+
 ## Что изменилось в 2.0.9-rb.1
 
 **Minecraft 1.21.1 · NeoForge 21.1.269 · Java 21 · Prism Launcher 12+**

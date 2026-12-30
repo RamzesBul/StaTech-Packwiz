@@ -11931,7 +11931,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "68389343f8f200dbc2c1ed0912f6a329e2e535b9dcd63173bfb0cae3edda765e"
+hash = "069f1b194e0b50f181694a9de9b85a592a34d326ce9db74c9c0d709924653bc1"
 metafile = true
 
 [[files]]
@@ -12291,7 +12291,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "aef09b12804eb50f218277b4010a45dc8513998b1517da7fbf73f134c1388469"
+hash = "33bb9d304f63ca05acbac89789fb0f8d38ee488424e6ac4c625f992f06bbf95f"
 metafile = true
 
 [[files]]
@@ -12707,11 +12707,6 @@ metafile = true
 [[files]]
 file = "mods/glodium.pw.toml"
 hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
-metafile = true
-
-[[files]]
-file = "mods/gnetum.pw.toml"
-hash = "d32fb169b49d0ad1789ec07d1acc9cc41811e7a0d9d435f2d4d9d89a92156573"
 metafile = true
 
 [[files]]
@@ -13350,7 +13345,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "0b9146c4b9d6b714df9a91cf924ee1dcba82a2d260bb712eb2c72b30b417391d"
+hash = "e8ec9f3a0ba2ebe381cf1513d00af7aac826fedb59aa630ff0feb2e7234fe323"
 metafile = true
 
 [[files]]
@@ -13500,7 +13495,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "d8dfcf8d1f48537cc1ef22e1bca6c5513066e9ca53b43e2b52e2ce6e715449ac"
+hash = "70d3559654a8c6d1caca0159c638cf6836cee04060e28e5b7b8817196158c250"
 metafile = true
 
 [[files]]

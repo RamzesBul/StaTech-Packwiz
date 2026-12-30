@@ -1,12 +1,12 @@
 name = "BadOptimizations"
-filename = "BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+filename = "BadOptimizations-3.0.3-1.20.6-1.21.8.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "80bcb46057b0f7b8c0e4995f5408d894af994257"
-url = "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+hash = "a0ed1398f7b6a276635bfdccdebc46789c28e9fb"
+url = "https://cdn.modrinth.com/data/g96Z4WVZ/versions/W4WjnUi6/BadOptimizations-3.0.3-1.20.6-1.21.8.jar"
 
 [update.modrinth]
 mod-id = "g96Z4WVZ"
-version = "vMfAKInY"
+version = "W4WjnUi6"
