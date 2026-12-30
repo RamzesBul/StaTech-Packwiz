@@ -12,17 +12,6 @@ ServerEvents.generateData('after_mods', event => {
         });
     }
 
-    // In 1.21.1 the dye ingredient uses "item", while the result uses "id".
-    if (matches('createdeco', '2.1.3')) {
-        event.json('createdeco:recipe/placard', {
-            type: 'minecraft:crafting_shapeless',
-            category: 'misc',
-            group: 'dye_placard',
-            ingredients: [{ tag: 'createdeco:placards' }, { item: 'minecraft:white_dye' }],
-            result: { count: 1, id: 'create:placard' },
-        });
-    }
-
     // Big Tires beta3 ships the mount recipe before the item is available.
     if (matches('bigtires', '1.0.0-beta3') && !Item.exists('bigtires:motorcycle_wheel_mount')) {
         event.json('bigtires:recipe/motorcycle_wheel_mount', {

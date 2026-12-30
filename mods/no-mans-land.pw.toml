@@ -1,13 +1,13 @@
 name = "No Mans Land"
-filename = "nomansland-1.6.3.jar"
+filename = "nomansland-1.6.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c6f69a4d7e23c07cf6321792cd134b99a2078938"
+hash = "54be122aaf55a0d573f0b87192759534792ada6c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9310995
+file-id = 10380887
 project-id = 538493

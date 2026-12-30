@@ -1,6 +1,6 @@
 name = "TMRV Updated"
 filename = "toomanyrecipeviewers-0.9.4-mc.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

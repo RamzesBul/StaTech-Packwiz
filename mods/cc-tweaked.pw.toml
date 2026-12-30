@@ -1,12 +1,12 @@
 name = "CC: Tweaked"
-filename = "cc-tweaked-1.21.1-forge-1.121.0.jar"
+filename = "cc-tweaked-1.21.1-forge-1.123.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "946c83390aadfe0d8077198fcf22804cee206637"
-url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/KNdTEfUA/cc-tweaked-1.21.1-forge-1.121.0.jar"
+hash = "2358ce85271e3eed4d31a7e16e76559a7de9e7f7"
+url = "https://cdn.modrinth.com/data/gu7yAYhd/versions/vNI1YrHg/cc-tweaked-1.21.1-forge-1.123.1.jar"
 
 [update.modrinth]
 mod-id = "gu7yAYhd"
-version = "KNdTEfUA"
+version = "vNI1YrHg"

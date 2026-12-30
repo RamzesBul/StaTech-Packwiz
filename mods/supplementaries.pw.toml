@@ -1,13 +1,13 @@
 name = "Supplementaries"
-filename = "supplementaries-1.21.1-4.1.6-neoforge.jar"
+filename = "supplementaries-1.21.1-4.1.10-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "be89c538c4509a03ec82989119dd0109094a0f04"
+hash = "7bc1443114a509957e685eaddff7feef46961e29"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10211764
+file-id = 10686682
 project-id = 412082

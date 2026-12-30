@@ -1,13 +1,13 @@
 name = "Mixed Litter"
-filename = "mixed_litter-1.2.2.jar"
+filename = "mixed_litter-1.2.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8565909bc8045ebbca0068615d6756523bcafe83"
+hash = "cf404cc16fa2df56e133103910f81c58b82db207"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8229294
+file-id = 10301858
 project-id = 1221222

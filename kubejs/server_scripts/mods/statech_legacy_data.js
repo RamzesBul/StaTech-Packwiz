@@ -1,11 +1,9 @@
-// StaTech 2.0.8: keep the original resources on disk and preserve the existing recipe set.
-// Review the separate statech_etcetera_faucet.zip filter if Etcetera is added or Supplementaries changes.
+// StaTech: keep the original resources on disk and preserve the existing recipe set.
 (() => {
     const registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
     const location = Java.loadClass('net.minecraft.resources.ResourceLocation');
     const matches = (id, version) => Platform.isLoaded(id) && Platform.getInfo(id).getVersion() === version;
     const cultural = matches('culturaldelights', '0.17.8');
-    const nml = matches('nomansland', '1.6.3');
 
     // LAST also covers the stale MI tables shipped in kubejs/data.
     ServerEvents.generateData('last', event => {
@@ -32,16 +30,5 @@
             disable('minecraft:recipe/beetroot_soup');
             disable('minecraft:recipe/rabbit_stew_from_brown_mushroom');
         }
-        if (nml && !Item.exists('minecraft:mossy_siltstone')) {
-            disable('nomansland:recipe/building/mossy_siltstone_bricks');
-        }
     });
-
-    if (nml) {
-        ServerEvents.tags('entity_type', event => {
-            if (!registries.ENTITY_TYPE.containsKey(location.parse('nomansland:cave_carp'))) {
-                event.remove('c:fishes', 'nomansland:cave_carp');
-            }
-        });
-    }
 })();

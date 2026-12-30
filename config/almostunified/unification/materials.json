@@ -37,7 +37,8 @@
     "createbigcannons:bronze_scrap"
   ],
   "ignored_recipe_types": [
-    "cucumber:shaped_tag"
+    "cucumber:shaped_tag",
+    "create:crushing"
   ],
   "ignored_recipe_ids": [
     "botania:marimorphosis/cataclasite",

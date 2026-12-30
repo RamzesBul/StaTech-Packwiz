@@ -1,13 +1,13 @@
 name = "StaTech Companion"
-filename = "stcm-1.0.7.jar"
+filename = "stcm-1.0.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8ef859d8a62224314fd7910d2e955d6b4c816bd1"
+hash = "94ab20d0cef5fe9bf6b7bd15351b8fb7cee8ba75"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9603115
+file-id = 10417811
 project-id = 1610931

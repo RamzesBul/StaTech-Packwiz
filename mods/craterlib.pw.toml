@@ -1,13 +1,13 @@
 name = "CraterLib"
-filename = "CraterLib-Neoforge-1.21-3.1.3.jar"
+filename = "CraterLib-Neoforge-1.21-3.1.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b20a3a2ada7f1dbd6e6413e6a287a12f1b53ff66"
+hash = "1c1ffdbfb961e1bd0204a479068ac41a92abcc61"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8884785
+file-id = 10648740
 project-id = 867099
