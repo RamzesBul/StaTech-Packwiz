@@ -1,12 +1,12 @@
 name = "sable fix mod"
-filename = "sable_fix_mod-1.1.0.jar"
+filename = "sable_fix_mod-1.1.2.jar"
 side = "server"
 
 [download]
 hash-format = "sha1"
-hash = "3a5f8a6925cdaac6cd95fe3a4966551bb93fd46a"
-url = "https://cdn.modrinth.com/data/GYtKFlIK/versions/nu5TnfWZ/sable_fix_mod-1.1.0.jar"
+hash = "d1590607d57ccb59efad542612e276c9ba5d12dc"
+url = "https://cdn.modrinth.com/data/GYtKFlIK/versions/QreIPHHn/sable_fix_mod-1.1.2.jar"
 
 [update.modrinth]
 mod-id = "GYtKFlIK"
-version = "nu5TnfWZ"
+version = "QreIPHHn"

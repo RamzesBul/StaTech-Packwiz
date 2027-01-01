@@ -1,12 +1,12 @@
 name = "AeroPortals"
-filename = "aeroportals-1.21.1-1.4.1.jar"
+filename = "aeroportals-1.21.1-1.5.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "193449ca13cf0944c5d818a9b3e19ea2c20fb7e6"
+hash = "6cd81afd68f73ad159124e14be8fa8c460b50122"
 mode = "metadata:curseforge"
 
 [update.curseforge]
-file-id = 10356676
+file-id = 10765528
 project-id = 1549100

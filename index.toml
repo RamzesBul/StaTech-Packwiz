@@ -11841,7 +11841,7 @@ metafile = true
 
 [[files]]
 file = "mods/aeroportals.pw.toml"
-hash = "a83a72b382c637ecac2498f972292d11e665a6b16b5e8096370058b9c206a893"
+hash = "4b73e090ff2360c04e26cdc1dd1d41fb2d7003f89285517dee4f5fbae1d39921"
 metafile = true
 
 [[files]]
@@ -12060,6 +12060,16 @@ hash = "1f14b0ddc382278cc019fe64eef74417cb5006cbbc9e88afc768f52fe7c141c1"
 metafile = true
 
 [[files]]
+file = "mods/cc-graphics.pw.toml"
+hash = "4ed646028dab38cc3968c7c0b52f1e38c87fb0edf783f607b2cb2b21be5fcc17"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked-unicode-support.pw.toml"
+hash = "aa6c9643951485610a2460ab3255a288b82add1efe7d62f0d59c591b85eb2987"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "b496f54e976e4a8148379b584944717dd52a062245022713557c5df0c8c4ffaf"
 metafile = true
@@ -12143,6 +12153,10 @@ metafile = true
 file = "mods/comforts.pw.toml"
 hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
 metafile = true
+
+[[files]]
+file = "mods/computercraft_cee_addon-1.1.1+fc23452.jar"
+hash = "954eb94d3eae0bf98931c1684e4699b34c399dd80fc12c6c279e5ea7fb203941"
 
 [[files]]
 file = "mods/construction-sticks.pw.toml"
@@ -12261,7 +12275,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deep-seas.pw.toml"
-hash = "a8c409b8dcf5ce909779238514d5e4a3df80465cd237d8e02910950f4a3176d4"
+hash = "8629407b9e6027738397b3d5b0b3cef0baf18562c1afef20d4c5db48afee7a10"
 metafile = true
 
 [[files]]
@@ -12351,7 +12365,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "4d19daa9967cd19b8b9ad1c8676859440d3917d39abe4b342f14477195e767ea"
+hash = "6dec18af05350cf7dfa6776ff2d6aa75906fd194680b566597f695a982bede3a"
 metafile = true
 
 [[files]]
@@ -13186,7 +13200,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable-fix-mod.pw.toml"
-hash = "f4309a35037f7ae6ae672ee0343e65f504b8e47089114dbd967d4122bf34ff0a"
+hash = "bf23721067271d386030ab999725abb92eabc46c1110be6c79a49288b6f6016b"
 metafile = true
 
 [[files]]
@@ -13495,7 +13509,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "70d3559654a8c6d1caca0159c638cf6836cee04060e28e5b7b8817196158c250"
+hash = "506f706626a4b12c33d4f0062f1eeb7ee997764a4d0b16d4461f05a7731a526e"
 metafile = true
 
 [[files]]

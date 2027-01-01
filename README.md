@@ -2,6 +2,13 @@
 
 Unofficial server pack based on [StaTech Industry 2 2.0.9](https://github.com/TheStaticVoid/StaTech-Industry/releases/tag/2.0.9) by staitc, Purple Dino, and GronkDev. The original pack artwork is used for the launcher icon.
 
+## Что изменилось в 2.0.9-rb.3
+
+- ComputerCraft CEE Addon 1.1.1 добавляет электрические компьютеры, мониторы, клавиатуры, серверные стойки и радиосвязь. В сборку включён оригинальный JAR от newclear без изменений.
+- CC: Graphics 0.2.1 добавляет пиксельную графику, а CC: Tweaked Unicode Support 1.0.4 позволяет использовать кириллицу на компьютерах и мониторах.
+- Обновлены Create: AeroPortals до 1.5.1, Create: Deep Seas до 3.4.10, Create Simurail до 0.1.12 и Vista до 7.2.2.
+- Серверный Sable Fix Mod 1.1.2 исправляет потерю предметов при сборке подвижных конструкций с хранилищами Create и двойными сундуками.
+
 ## Что изменилось в 2.0.9-rb.2
 
 - Убран Gnetum из-за мерцания чата, полос здоровья, брони и голода. Packwiz удалит мод при следующем запуске.
