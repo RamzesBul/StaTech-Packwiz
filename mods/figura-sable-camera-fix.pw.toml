@@ -1,0 +1,8 @@
+name = "Figura Sable Camera Fix"
+filename = "figurasablecamerafix-1.0.4.jar"
+side = "client"
+
+[download]
+url = "https://github.com/RamzesBul/StaTech-Client-Fixes/releases/download/figura-sable-camera-fix-v1.0.4/figurasablecamerafix-1.0.4.jar"
+hash-format = "sha256"
+hash = "f9e329bf876886fdb022adfa2e66dfbc2a52f231aa4ec4055a084db0ca13b493"
